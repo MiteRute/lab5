@@ -1,0 +1,170 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f0f0f0;
+}
+
+.full {
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+header,
+footer {
+    padding: 16px;
+    background-color: cadetblue;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+header .right-side,
+header .left-side,
+footer .right-side,
+footer .left-side {
+    margin-bottom: 8px;
+}
+
+header .left-side:last-child,
+footer .left-side:last-child {
+    margin-bottom: 0;
+}
+
+
+.middle-full {
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.middle-left,
+.middle-right {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+}
+
+
+.middle-left-left {
+    background: mediumpurple;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.white-thing {
+    height: 8px;
+    background: #ffffff;
+    margin: 8px 0;
+}
+
+.middle-left-right {
+    background: mediumpurple;
+    padding: 10px;
+    box-sizing: border-box;
+    color: #ffffff;
+    border-radius: 4px;
+}
+
+.middle-left-right ul {
+    padding-left: 20px;
+}
+
+.middle-left-right ul ul {
+    padding-left: 20px;
+    list-style-type: circle;
+}
+
+.middle-left > map {
+    display: none;
+}
+
+.middle-top-right {
+    background: salmon;
+    padding: 12px;
+    box-sizing: border-box;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.right-middle {
+    box-sizing: border-box;
+}
+
+.middle-right-side {
+    background: darkseagreen;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+
+.middle-right-side ol {
+    padding-left: 20px;
+}
+
+.right-middle-white {
+    height: 8px;
+    background: #ffffff;
+    margin-bottom: 12px;
+}
+
+
+.menu {
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.menu a {
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #ffffff;
+    border-radius: 6px;
+    border: 2px solid #000000;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.menu a:last-child {
+    margin-bottom: 0;
+}
+
+.menu a:hover {
+    background: #000000;
+    color: #ffffff;
+}
+
+@media (max-width: 360px) {
+    .full {
+        max-width: 100%;
+    }
+
+    header,
+    footer,
+    .middle-full {
+        padding: 12px;
+    }
+
+    .menu a {
+        font-size: 15px;
+        padding: 10px;
+    }
+}
